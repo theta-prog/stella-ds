@@ -1,5 +1,11 @@
 # @stella-ds/mcp
 
+## 0.2.2
+
+### Patch Changes
+
+- 2e8b588: Require patched Hono, Node adapter and WebSocket releases for the MCP server.
+
 ## 0.2.1
 
 ### Patch Changes
